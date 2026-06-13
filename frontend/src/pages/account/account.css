@@ -1,0 +1,121 @@
+/* account.css */
+
+/* Global body styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1d2b64, #f8cdda); /* Cool gradient background */
+  color: #e0e0e0;
+  box-sizing: border-box;
+  height: 100vh;
+}
+
+/* Profile Container */
+.profile {
+  max-width: 650px;
+  margin: 80px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1); /* Glassmorphism background */
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+  position: relative;
+}
+
+/* Profile Heading */
+.profile h2 {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Profile Information */
+.profile-info p {
+  font-size: 1.3rem;
+  margin: 18px 0;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.2); /* Soft background for info */
+  color: #e0e0e0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover effect for Name and Email */
+.profile-info p:hover {
+  background: rgba(33, 150, 243, 0.4); /* Light blue hover */
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+  transform: scale(1.03);
+}
+
+/* Bullet icon before Name and Email */
+.profile-info p::before {
+  content: '\2022'; /* Bullet point */
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: #2196f3;
+}
+
+/* Common Button styles */
+.common-btn {
+  margin-top: 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: uppercase;
+}
+
+/* Button Hover Effect */
+.common-btn:hover {
+  background-color: #1976d2;
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(33, 150, 243, 0.4);
+}
+
+/* Red Logout Button override */
+.common-btn[style*="red"] {
+  background-color: #e53935 !important;
+}
+
+.common-btn[style*="red"]:hover {
+  background-color: #c62828 !important;
+  box-shadow: 0 6px 18px rgba(229, 57, 53, 0.5);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .profile {
+    padding: 20px;
+  }
+
+  .profile h2 {
+    font-size: 2rem;
+  }
+
+  .profile-info p {
+    font-size: 1.1rem;
+  }
+
+  .common-btn {
+    font-size: 0.9rem;
+    padding: 10px 16px;
+  }
+}
